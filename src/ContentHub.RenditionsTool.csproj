@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ch-renditions</AssemblyName>
+    <RootNamespace>ContentHub.RenditionsTool</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Pick the Web SDK version that matches your Content Hub instance if "*" gives you trouble. -->
+    <PackageReference Include="Stylelabs.M.Sdk.WebClient" Version="*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="appsettings.local.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('appsettings.local.json')" />
+  </ItemGroup>
+
+</Project>

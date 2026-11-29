@@ -1,0 +1,7 @@
+bin/
+obj/
+output/
+.vs/
+*.user
+# Secrets live here, never commit it
+src/appsettings.local.json
