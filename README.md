@@ -29,7 +29,8 @@ Put secrets in `src/appsettings.local.json`, which is git-ignored:
     "Sandbox": {
       "ClientId": "<client id>",
       "ClientSecret": "<client secret>",
-      "Username": "<user name>"
+      "Username": "<user name>",
+      "Password": "<password>"
     }
   }
 }
